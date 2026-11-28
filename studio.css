@@ -1,0 +1,239 @@
+.ds-studio {
+  color: var(--ink);
+  --ds-line: var(--line);
+  --ds-mute: var(--muted);
+  --ds-paper: var(--paper);
+  --ds-accent: var(--accent);
+  line-height: 1.55;
+  min-width: 0
+}
+
+.ds-studio * {
+  box-sizing: border-box
+}
+
+.ds-help {
+  color: var(--ds-mute);
+  font-size: .9rem;
+  margin: .5rem 0 1rem
+}
+
+.ds-studio select,
+.ds-studio input,
+.ds-studio textarea,
+.ds-studio button {
+  font: inherit;
+  color: inherit;
+  min-width: 0
+}
+
+.ds-studio select,
+.ds-studio input,
+.ds-studio textarea {
+  display: block;
+  width: 100%;
+  padding: .56rem .66rem;
+  border-radius: 6px;
+  background: var(--ds-paper);
+  border: 1px solid var(--ds-line);
+  margin: 0
+}
+
+.ds-studio textarea {
+  resize: vertical
+}
+
+.ds-studio button {
+  cursor: pointer;
+  border: 1px solid var(--ds-line);
+  border-radius: 6px;
+  background: var(--ds-paper);
+  padding: .5rem .78rem;
+  font-size: .86rem
+}
+
+.ds-studio button:hover {
+  border-color: var(--ds-accent);
+  color: var(--ds-accent)
+}
+
+.ds-studio :focus-visible {
+  outline: 2px solid var(--ds-accent);
+  outline-offset: 2px
+}
+
+.ds-shelf,
+.ds-actions,
+.ds-custom {
+  display: flex;
+  align-items: end;
+  gap: .5rem;
+  flex-wrap: wrap
+}
+
+.ds-shelf {
+  padding: 1rem;
+  background: var(--soft);
+  border: 1px solid var(--ds-line);
+  border-radius: 9px
+}
+
+.ds-shelf label {
+  flex: 1 1 160px;
+  max-width: 410px
+}
+
+.ds-studio .ds-label {
+  display: grid;
+  gap: .35rem;
+  font-size: .83rem;
+  font-weight: 600
+}
+
+.ds-label input,
+.ds-label textarea,
+.ds-label select {
+  font-weight: 400
+}
+
+.ds-status {
+  min-height: 1.5em;
+  color: var(--ds-accent);
+  margin: .3rem 0;
+  font-size: .83rem
+}
+
+.ds-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(250px, .85fr);
+  gap: clamp(14px, 2vw, 30px);
+  align-items: start
+}
+
+.ds-form,
+.ds-preview,
+.ds-axis {
+  min-width: 0
+}
+
+.ds-meta {
+  display: grid;
+  gap: .75rem;
+  margin: 0 0 1.25rem
+}
+
+.ds-studio h2 {
+  font-family: Georgia, "Songti SC", "SimSun", serif;
+  font-size: 1.4rem;
+  line-height: 1.25;
+  margin: .3rem 0 .7rem
+}
+
+.ds-axes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(165px, 100%), 1fr));
+  gap: 10px
+}
+
+.ds-axis {
+  background: var(--ds-paper);
+  border: 1px solid var(--ds-line);
+  border-radius: 8px;
+  padding: 12px
+}
+
+.ds-axis-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  margin: 0 0 8px
+}
+
+.ds-axis-title strong {
+  font-size: .93rem
+}
+
+.ds-axis-title small {
+  color: var(--ds-mute);
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: .76rem
+}
+
+.ds-axis select,
+.ds-axis input {
+  font-size: .82rem
+}
+
+.ds-custom {
+  margin: 6px 0;
+  align-items: center;
+  flex-wrap: nowrap
+}
+
+.ds-custom[hidden] {
+  display: none
+}
+
+.ds-custom button {
+  flex: none
+}
+
+.ds-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px
+}
+
+.ds-chips:not(:empty) {
+  margin-top: 7px
+}
+
+.ds-studio .ds-chip {
+  border: 0;
+  background: var(--soft);
+  color: var(--ds-accent);
+  font-size: .77rem;
+  padding: .26rem .48rem;
+  overflow-wrap: anywhere;
+  text-align: left
+}
+
+.ds-preview {
+  position: sticky;
+  top: 5.25rem;
+  padding: clamp(14px, 1.6vw, 22px);
+  background: var(--soft);
+  border: 1px solid var(--ds-line);
+  border-radius: 10px
+}
+
+.ds-preview .ds-output {
+  font-family: "IBM Plex Mono", Consolas, "Microsoft YaHei", sans-serif;
+  font-size: .86rem;
+  line-height: 1.75;
+  margin: 12px 0;
+  height: clamp(235px, 43vh, 520px);
+  color: var(--ink)
+}
+
+.ds-studio .ds-primary {
+  background: var(--ds-accent);
+  border-color: var(--ds-accent);
+  color: var(--bg)
+}
+
+@media(max-width:850px) {
+  .ds-layout {
+    grid-template-columns: 1fr
+  }
+
+  .ds-preview {
+    position: static
+  }
+
+  .ds-preview .ds-output {
+    height: 280px
+  }
+}

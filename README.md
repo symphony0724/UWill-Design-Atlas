@@ -1,2 +1,16 @@
-# UWill-Design-Atlas
-An illustrated guide to web and game design, with real-world examples, interactive demos, and an AI prompt workbench.
+# UWill Design Atlas
+
+超有为 · AI 创意设计百科。浏览真实网页和游戏案例，操作交互实验，并在 AI 工作台组合设计提示词。
+
+## 打开网站
+
+在电脑上双击 `index.html` 即可离线浏览。发布到 GitHub 时，将本目录里的全部文件和子目录一起上传到仓库根目录。提交后，在 **Settings → Pages** 选择 **Deploy from a branch**，分支选包含这些文件的分支，目录选 **/ (root)**，然后保存。
+
+## 目录
+
+- `data/` 包含可直接编辑的双语词条、案例、来源及实验预览索引。
+- `media/` 按需载入图片。清单中的原始文件路径可在 `media/index.js` 查到所属图片包，各图片包保存原始文件的 Base64 编码。
+- `assets/` 存放独立交互示例直接引用的图片。
+- `licenses/` 包含署名、来源与使用限制，详见[素材来源清单](licenses/素材来源清单.csv)。
+
+图片和示例可离线查看。打开外部参考与许可页需要网络。

@@ -1,0 +1,27 @@
+// External references only. License scope is recorded for the specific kind of work.
+window.RESOURCES = [
+  ["Awwwards", "https://www.awwwards.com/", "灵感参考", "从获奖网站观察导航、字体层级和滚动节奏。案例中的截图、品牌和源码需要各自权利人的授权。", "https://www.awwwards.com/"],
+  ["Codrops", "https://tympanus.net/codrops/", "代码示例", "可下载演示代码通常采用 MIT，个别项目另有条款。演示照片、模型和字体须分别核对。", "https://tympanus.net/codrops/licensing/"],
+  ["CodePen", "https://codepen.io/", "代码示例", "公开 Pen 的代码适用 MIT，复用时保留许可声明。外链图片和依赖另查来源；私有 Pen 查作者许可。", "https://blog.codepen.io/documentation/licensing/"],
+  ["Three.js", "https://threejs.org/", "开发工具", "三维渲染库采用 MIT，分发时附版权及许可声明。示例场景使用的模型和贴图单独授权。", "https://github.com/mrdoob/three.js/blob/dev/LICENSE"],
+  ["GSAP", "https://gsap.com/", "开发工具", "标准许可允许免费用于商业网站和应用。制作与 Webflow 竞争的可视化动画编辑工具涉及额外限制。", "https://gsap.com/community/standard-license/"],
+  ["React Bits", "https://reactbits.dev/", "代码示例", "社区组件使用 MIT 加 Commons Clause，可整合进商业产品。条款限制组件本身的转售、再许可和再分发，Pro 版另有协议。", "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"],
+  ["Magic UI", "https://magicui.design/", "代码示例", "公开仓库的组件采用 MIT，复制时保留许可。Pro 模板应核对购买条款。", "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md"],
+  ["Aceternity UI", "https://ui.aceternity.com/", "代码示例", "按组件或模板核对授权。Pro 许可允许集成到最终产品，限制以组件库或模板形式转售。", "https://ui.aceternity.com/licence"],
+  ["shadcn/ui", "https://ui.shadcn.com/", "代码示例", "公开仓库的组件代码采用 MIT；随分发附原版权及许可，并核对新增依赖。", "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md"],
+  ["Mobbin", "https://mobbin.com/", "灵感参考", "按用户流程研究真实产品界面。产品截图涉及原产品权利，发布截图集或产品素材前检查平台条款及权利人许可。", "https://mobbin.com/terms"],
+  ["Behance", "https://www.behance.net/", "灵感参考", "适合研究项目叙事与视觉系统。作者可为每个项目设置版权与许可，复用前检查该作品的标示。", "https://help.behance.net/hc/en-us/articles/204483684-Guide-Create-Publish-A-Project"],
+  ["Dribbble", "https://dribbble.com/", "灵感参考", "浏览设计师的界面与交互动图。下载、改编或发布作品时检查创作者授权及商品条款。", "https://dribbble.com/terms"],
+  ["Game UI Database", "https://www.gameuidatabase.com/", "灵感参考", "按游戏或界面功能研究 HUD 和菜单。此处仅链接索引，截图商用授权须向对应权利人核实。", "https://www.gameuidatabase.com/"],
+  ["Interface In Game", "https://interfaceingame.com/", "灵感参考", "用真实菜单和操作流程研究游戏反馈。个案页面标示游戏和开发商，游戏画面的再利用须核实授权。", "https://interfaceingame.com/games/onimusha-way-of-the-sword/"],
+  ["ArtStation", "https://www.artstation.com/", "灵感参考", "作品集可研究角色、环境和光照。购买 Marketplace 素材时分别检查许可档位和商品附加条件。", "https://www.artstation.com/tos"],
+  ["Kenney", "https://kenney.nl/assets", "素材资源", "官方素材页上的游戏资产采用 CC0，可商用，署名自愿。工具与品牌标志应另行核对。", "https://kenney.nl/support"],
+  ["OpenGameArt", "https://opengameart.org/", "素材资源", "每项素材列出许可证与署名要求。下载时记录作者、文件版本及选用的许可，留意 BY-SA 的相同方式共享要求。", "https://opengameart.org/content/faq"],
+  ["itch.io", "https://itch.io/game-assets", "素材资源", "像素、音效和游戏界面包由创作者独立发布。按包核对商用、修改、署名及再分发条件。", "https://itch.io/docs/legal/terms"],
+  ["HTML5 UP", "https://html5up.net/", "网页模板", "官方免费模板采用 CC BY 3.0，可修改和商用，须注明设计来源与许可。样例媒体核对模板自带说明。", "https://html5up.net/license"],
+  ["Start Bootstrap", "https://startbootstrap.com/", "网页模板", "免费开源主题通常采用 MIT，保留随包许可。Pro 系列按产品授权使用。", "https://startbootstrap.com/licenses"],
+  ["Google Fonts", "https://fonts.google.com/", "素材资源", "下载字体时保留家族目录内的许可证。许多字体采用 OFL，历史字体也可能采用 Apache 或 UFL。", "https://github.com/google/fonts"],
+  ["Lucide", "https://lucide.dev/", "素材资源", "图标采用 ISC，来自 Feather 的图标适用 MIT。分发图标时保留相应版权与许可。", "https://lucide.dev/license"],
+  ["Rive", "https://rive.app/", "动效资源", "可研究状态机和可交互动画。Marketplace 作品页逐项列出许可，例如 CC BY 要求署名。", "https://rive.app/marketplace/24027-44890-acess-your-files/"],
+  ["LottieFiles", "https://lottiefiles.com/", "动效资源", "标示 Lottie Simple License 的公开动画可用于商业作品；分发原件或改作时沿用许可，禁止汇集文件复制竞争服务。付费项目核对商品协议。", "https://lottiefiles.com/page/license"]
+].map(([name, url, type, note, licenseUrl]) => ({ name, url, type, note, licenseUrl }));
